@@ -1,0 +1,135 @@
+# Naive (Before) Prompts & Scratch Outputs
+
+Run each prompt below in a fresh ChatGPT chat (https://chatgpt.com/) and paste ChatGPT's raw response under each "Before Output" section.
+
+============================================================
+1. Blog Post (Before Prompt)
+============================================================
+Prompt:
+Write a blog post about why remote work is good.
+
+# **Why Remote Work Is Good**
+
+Remote work has become popular because technology allows people to work from anywhere. It offers several benefits for employees and companies.
+
+**1. Better Work-Life Balance:** Employees get more time for family and personal activities.
+
+**2. Saves Time and Money:** No daily commuting means lower travel costs and less wasted time.
+
+**3. Higher Productivity:** A comfortable working environment can improve focus and efficiency.
+
+**4. Global Opportunities:** Employees can work with companies worldwide without relocating.
+
+**5. Lower Business Costs:** Companies save money on office rent and maintenance.
+
+**Conclusion:** Remote work provides flexibility, saves money, and improves work-life balance, making it a valuable part of modern working culture.
+
+
+============================================================
+2. LinkedIn Post (Before Prompt)
+============================================================
+Prompt:
+Write a LinkedIn post about learning prompt engineering.
+**Learning Prompt Engineering 🚀**
+
+Artificial Intelligence is changing the way we work, learn, and solve problems.
+
+I'm currently exploring Prompt Engineering and learning how to communicate effectively with AI tools like ChatGPT.
+
+From writing better prompts to generating structured outputs, every experiment is helping me understand the power of AI.
+
+**Learning today, building tomorrow!** 💡
+
+
+============================================================
+3. Email Campaign (Before Prompt)
+============================================================
+Prompt:
+Write a sales email promoting our new water bottle.
+Hi there,
+
+Stay hydrated and refreshed throughout the day with our brand-new water bottle!
+
+Designed for convenience, durability, and everyday use, it's the perfect companion for work, travel, and fitness.
+
+**Why you'll love it:**
+- Stylish and lightweight design
+- Easy to carry anywhere
+- Durable and reusable
+- Perfect for everyday hydration
+
+Order yours today and make hydration easier!
+
+Best regards,  
+Sales Team
+
+============================================================
+4. Instagram Caption (Before Prompt)
+============================================================
+Prompt:
+Write an Instagram caption for a picture of a coffee cup.
+Coffee first, everything else later! ☕❤️
+
+A little coffee, a little happiness, and a peaceful moment. ✨
+
+\#CoffeeLover #CoffeeTime #DailyVibes #CoffeeMood #GoodVibes
+
+============================================================
+5. YouTube Script (Before Prompt)
+============================================================
+Prompt:
+Write a YouTube video script about how to start a business.
+
+# **YouTube Script: How to Start a Business**
+
+**Introduction:**
+
+Have you ever dreamed of starting your own business? Today, I'll share five simple steps to turn your business idea into reality.
+
+**Step 1: Find Your Idea**
+
+Choose a business idea based on your interests, skills, and market demand.
+
+**Step 2: Research the Market**
+
+Understand your customers, competitors, and the problems your product or service can solve.
+
+**Step 3: Create a Business Plan**
+
+Decide your goals, budget, pricing, and business strategy.
+
+**Step 4: Build Your Brand**
+
+Choose a business name, create a logo, and establish your online presence.
+
+**Step 5: Start and Grow**
+
+Launch your business, promote your products, collect customer feedback, and improve continuously.
+
+**Conclusion:**
+
+Starting a business requires planning, patience, and consistency. Don't wait for the perfect moment. Start small, learn from mistakes, and keep growing!
+
+If you found this video helpful, like, share, and subscribe for more business tips!
+
+============================================================
+6. Product Description (Before Prompt)
+============================================================
+Prompt:
+Write a product description for a wireless mouse.
+
+Before Output (paste ChatGPT response below):
+# **Wireless Mouse – Smooth, Comfortable & Reliable**
+
+Experience smooth and effortless navigation with our wireless mouse. Designed for comfort and convenience, it is perfect for students, professionals, and everyday computer users.
+
+**Key Features:**
+
+- Wireless connectivity for a clutter-free workspace.
+- Ergonomic design for comfortable use.
+- Smooth and precise cursor movement.
+- Lightweight and portable.
+- Easy setup and user-friendly operation.
+
+Make your everyday computer experience easier with a reliable wireless mouse!&#x20;
+
